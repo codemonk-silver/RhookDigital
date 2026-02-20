@@ -1,8 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, TrendingUp, Quote } from 'lucide-react';
+import { ArrowLeft, TrendingUp, Quote } from 'lucide-react';
 import { useStore } from '../store/useStore';
-import { SectionHeader } from '../components/SectionHeader';
 
 export const CaseStudyDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();

@@ -1,8 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, CheckCircle2, ArrowRight } from 'lucide-react';
+import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { useStore } from '../store/useStore';
-import { SectionHeader } from '../components/SectionHeader';
 
 export const ServiceDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();

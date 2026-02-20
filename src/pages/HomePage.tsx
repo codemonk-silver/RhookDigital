@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { 
   ArrowRight, BarChart3, Users, Target, Zap, CheckCircle2, 
   Play, ChevronDown, TrendingUp, Award, Globe, Shield,
-  Sparkles, ArrowUpRight, MousePointer2, Layers, LineChart,
-  Mail, Phone, MapPin, Clock, Star, Quote, Menu, X
+  Sparkles, ArrowUpRight, Layers, LineChart,
+  Mail, Phone, Clock, Star, Quote
 } from 'lucide-react';
 import { useStore } from '../store/useStore';
 import { INITIAL_SERVICES } from '../data/services';

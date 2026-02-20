@@ -26,7 +26,7 @@ export const ServicesPage: React.FC = () => {
         />
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {services.map((service, idx) => (
+          {services.map((service) => (
             <Link 
               key={service.id}
               to={`/services/${service.id}`}
